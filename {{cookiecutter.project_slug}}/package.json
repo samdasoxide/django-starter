@@ -12,7 +12,7 @@
     "url": "{{ cookiecutter.repo_url }}"
   },
   "scripts": {
-    "start": "gulp",
+    "start": "node init && gulp",
     "gulp": "gulp",
     "development": "gulp",
     "production": "gulp production",
